@@ -1,6 +1,9 @@
 
 The Shell engine contains a platform for developing apps which run in a shell environment. App commands registered with this engine can be called on the command line with appropriate arguments or run in an interactive mode.
 
+## Running the Shell Engine
+The Shell engine is invoked using the run_shell script. This script is located in the shell subdirectory of the scripts area.
+
 ## Help
 To get documentation use the help command:
 
