@@ -9,7 +9,7 @@ To get documentation use the help command:
 
 
 ```bash
-  $ python run_shell.py help
+  $ run_shell.sh /tank/root/  help
 
 Usage: run_shell.py <command> [options]
 Commands available in all environments:
@@ -32,7 +32,7 @@ Options:
 Arguments after the initial command which are not part of the optional flagged arguments will be passed along to the command specified. Arguments containing a single '=' will be treated as key-word argument. Argument values containing comma's will be converted to lists of strings before being passed along.
 
 ```shell
-  $ python run_shell.py print_args  foo,bar,bang  param_2=king
+  $ run_shell.sh /tank/root/  print_args  foo,bar,bang  param_2=king
 
 param_1:  ['foo', 'bar', 'bang']
 param_2:  king
@@ -47,7 +47,7 @@ When run in interactive mode, a python shell is opened with the environment of t
 
 
 ```bash
-  $ python run_shell.py publish_file -i arg_1 arg_1 key=value
+  $ run_shell.sh /tank/root/  publish_file -i arg_1 arg_1 key=value
 
 ##################################
 #                                #
