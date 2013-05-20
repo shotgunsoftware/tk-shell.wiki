@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.0
+Added PyQt Support.
+
+*Details:*
+* Engine now supports PyQt4 for UIs. This is detected at runtime, and if 
+  tank can load PyQt4 from the python system path, it will attempt to use it.
+  This is a fallback in case PySide is not found.
+* Better error messages when PySide/PyQt4 is not installed - the engine now
+  presents some more polished feedback in the case a UI based app is launched
+  but neither PySide nor PyQt exists to handle the UI creation.
+
 # v0.2.7
 Better handling of keyboard interrupts.
 
@@ -33,6 +44,8 @@ Adjustments to work nicely with core v0.12.5
 
 # v0.1.0
 Baseline Release.
+
+
 
 
 
