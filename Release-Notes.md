@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.0
+Updated visual style to better match Maya.
+
+*Details:*
+This change affects the visual appearance of all apps running in the engine, making their visual appearance much more consistent with the look and feel that you would get inside Maya. Please note that after this upgrade, app UIs will look slightly different.
+
 # v0.3.8
 Updated PySide version handling to support very old versions!
 
@@ -68,6 +74,8 @@ Adjustments to work nicely with core v0.12.5
 
 # v0.1.0
 Baseline Release.
+
+
 
 
 
