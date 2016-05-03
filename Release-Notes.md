@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.2
+**2016-May-03**
+
+Engine is now less strict about when PySide/PyQt can be used to display UIs.
+
+*Details:*
+
+The engine used to allow UIs to be displayed using an engine  methods only if they were executed through commands. Now the engine allows the methods to be invoked as soon as a QApplication is made available.
+
+
 # v0.4.1
 Improved logic for indication of a UI present
 
@@ -87,6 +97,8 @@ Adjustments to work nicely with core v0.12.5
 
 # v0.1.0
 Baseline Release.
+
+
 
 
 
