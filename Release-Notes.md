@@ -6,11 +6,12 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.4.2
 **2016-May-03**
 
-Engine is now less strict about when PySide/PyQt can be used to display UIs.
+Fixed a PyQt issue with dialogs and made the engine more flexible about when PyQt/PySide can be used to show UIs.
 
 *Details:*
 
-The engine used to allow UIs to be displayed using an engine  methods only if they were executed through commands. Now the engine allows the methods to be invoked as soon as a QApplication is made available.
+- Fixes an issue with PyQt where the `exec_` method on dialogs always returned `None`. (thanks [Jonathan Stone](https://github.com/jstone-lucasfilm)!)
+- The engine used to allow UIs to be displayed using the engine's `show` methods only if they were executed through commands. Now the engine allows the methods to be invoked as soon as a `QApplication` is made available. Therefore this allows UIs to be shown while using the `tank shell` command.
 
 
 # v0.4.1
