@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.8.1
 **2020-Apr-24**
 
-Fixes a bug when launching GUI apps on Linux KDE with PySide2.
+Fixed an issue that prevented GUI apps from being launched on a Linux KDE environment with PySide2
 
 # v0.8.0
 **2020-Jan-22**
