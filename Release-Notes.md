@@ -5,6 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v0.9.0
 **2021-Jun-01**
+
 Rebranded to ShotGrid
 
 # v0.8.1
